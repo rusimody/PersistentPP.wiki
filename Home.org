@@ -1,7 +1,7 @@
 #+TITLE: Programming Paradigms 
-* Typeful Programming Environment
+** Typeful Programming Environment
 - [[https://github.com/rusimody/gofer][Gofer]]
-* C Programming papers
+** C Programming papers
 - [[http://dl.acm.org/citation.cfm?id=126471][C in Education and Software Engineering]]
 - [[http://blog.languager.org/2013/02/c-in-education-and-software-engineering.html][Recent update on above]]
 - [[http://dl.acm.org/citation.cfm?id=130981.130992][A calculus for understanding type declarations in C]]
