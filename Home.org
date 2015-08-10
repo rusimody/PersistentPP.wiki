@@ -1,5 +1,5 @@
 #+TITLE: Programming Paradigms
 * C programming 
-** [[http://dl.acm.org/citation.cfm?id=126471]C in Education and Software Engineering]]
+** [[http://dl.acm.org/citation.cfm?id=126471][C in Education and Software Engineering]]
 ** [[http://blog.languager.org/2013/02/c-in-education-and-software-engineering.html][Recent blog ]]
 ** [[http://dl.acm.org/citation.cfm?id=130981.130992][A calculus for understanding type declarations in C]]
