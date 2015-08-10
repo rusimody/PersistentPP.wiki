@@ -1,4 +1,4 @@
-#+TITLE: Programming Paradigms
+#+TITLE: Programming Paradigms Paper
 * C programming 
 ** [[http://dl.acm.org/citation.cfm?id=126471][C in Education and Software Engineering]]
 ** [[http://blog.languager.org/2013/02/c-in-education-and-software-engineering.html][Recent blog ]]
