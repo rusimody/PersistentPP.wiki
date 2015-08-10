@@ -1,3 +1,4 @@
 #+TITLE: Programming Paradigms
-* Links
-** [[http://www.the-magus.in/Publications/chor.pdf][Article on the horrors of C as a mother-tongue programming language]]
+* Horrors of C as programming mother-tongue
+** [[http://www.the-magus.in/Publications/chor.pdf][Old Article]]
+** [[http://blog.languager.org/2013/02/c-in-education-and-software-engineering.html][Recent blog ]]
